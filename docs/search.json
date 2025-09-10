@@ -11,6 +11,27 @@
     "href": "index.html",
     "title": "fg-students.github.io",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Before doing any research, computation, figure or table you need to be sure that every paperwork is done. The main steps for the graduation process are described in the official website https://www.psicologia.unipd.it/studenti-iscritti/didattica-offerta-formativa/prove-finali.\nYou need to take care about this process. I can guarantee that any action required by me, will be taken as soon as possible and within the deadlines. However, actions that are required by you are your responsibility. I am of course available for any doubts or question. For strictly administrative questions (deadline, required documents, credits, exams problems) I suggest you to ask the administrative offices."
+  },
+  {
+    "objectID": "index.html#before-starting-the-thesis",
+    "href": "index.html#before-starting-the-thesis",
+    "title": "fg-students.github.io",
+    "section": "",
+    "text": "Before doing any research, computation, figure or table you need to be sure that every paperwork is done. The main steps for the graduation process are described in the official website https://www.psicologia.unipd.it/studenti-iscritti/didattica-offerta-formativa/prove-finali.\nYou need to take care about this process. I can guarantee that any action required by me, will be taken as soon as possible and within the deadlines. However, actions that are required by you are your responsibility. I am of course available for any doubts or question. For strictly administrative questions (deadline, required documents, credits, exams problems) I suggest you to ask the administrative offices."
+  },
+  {
+    "objectID": "index.html#how-to-write-the-thesis",
+    "href": "index.html#how-to-write-the-thesis",
+    "title": "fg-students.github.io",
+    "section": "How to write the thesis",
+    "text": "How to write the thesis\nRegardless the specific thesis work, there are some common aspects that is mandatory to know. In particular:\n\nthe American Psychological Associations (APA) rules for writing and reporting. Not all the rules, but the main guidelines for reporting\nhow to conduct a bibliographic research, manage your references effectively and create your bibliography correctly (partially related to APA rules)\n\n\nFor writing, especially thesis with a lot of figures, tables and statistics I require using a literate programming framework. In particular, I suggest you to learn the essential elements of Quarto. Quarto is basically a system to write code (e.g., R code for producing a figure) and text into a single document that can be compiled to create the final (e.g., pdf) result.\nI created a template that you can use that already contains all the typographical rules required by the School of Psychology. You can see the template here https://github.com/psicostat/thesis.\nAfter the initial learning curve compared to standard word-processing software (e.g., Microsoft Word) there are huge advantages in using Quarto, you will see."
+  },
+  {
+    "objectID": "index.html#data-analysis-and-coding-in-general",
+    "href": "index.html#data-analysis-and-coding-in-general",
+    "title": "fg-students.github.io",
+    "section": "Data analysis and coding in general",
+    "text": "Data analysis and coding in general\nIf your thesis requires some kind of data analysis or coding, I expect you to understand and perform these operations by yourself. I will be always available for code review, suggestions, doubts or questions but I will work with you and not instead of you. You can use any LLM (e.g., GPT), but I highly suggest you to at least understand what is going on and use AI as a supporting tool. There is a separated page about using LLMs for coding, data analysis and writing.\nIn practice, I espect a reasoned responses when asked to clarify a certain piece of code or any other related element. I am not a statistician or a programmer and you (so far) neither (if is not your background). But we are required to understand why we use our tool and some kind of more in depth understanding."
   }
 ]
