@@ -1,8 +1,9 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "fg-students.github.io"
+  title: "Students Starting Pack"
   navbar:
     left:
       - href: index.qmd
